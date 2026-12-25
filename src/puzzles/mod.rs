@@ -1,6 +1,7 @@
 mod y2023;
 mod y2024;
 mod y2025;
+mod y2026;
 
 use std::time::Instant;
 
@@ -72,6 +73,7 @@ impl Puzzle {
             (Year::_2025, Day::_10) => y2025::d10::get_solver(),
             (Year::_2025, Day::_11) => y2025::d11::get_solver(),
             (Year::_2025, Day::_12) => y2025::d12::get_solver(),
+            (Year::_2026, Day::_01) => y2026::d01::get_solver(),
             _ => return,
         };
 
@@ -90,6 +92,7 @@ impl Puzzle {
 
 #[derive(Clone, Debug, ValueEnum)]
 pub enum Year {
+    _2026,
     _2025,
     _2024,
     _2023,
@@ -101,6 +104,7 @@ impl std::fmt::Display for Year {
             f,
             "{}",
             match self {
+                Year::_2026 => "2026",
                 Year::_2025 => "2025",
                 Year::_2024 => "2024",
                 Year::_2023 => "2023",

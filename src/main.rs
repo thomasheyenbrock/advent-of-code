@@ -7,7 +7,4 @@ fn main() {
     for puzzle in puzzles {
         puzzle.solve();
     }
-
-    // let input = read_input(Year::_2025, Day::_01)?;
-    // y2025::d01::run(&input);
 }
