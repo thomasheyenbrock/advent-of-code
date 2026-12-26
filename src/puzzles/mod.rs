@@ -77,6 +77,7 @@ impl Puzzle {
             (Year::_2026, Day::_02) => y2026::d02::get_solver(),
             (Year::_2026, Day::_03) => y2026::d03::get_solver(),
             (Year::_2026, Day::_04) => y2026::d04::get_solver(),
+            (Year::_2026, Day::_05) => y2026::d05::get_solver(),
             _ => return,
         };
 
