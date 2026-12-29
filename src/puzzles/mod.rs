@@ -80,6 +80,7 @@ impl Puzzle {
             (Year::_2026, Day::_05) => y2026::d05::get_solver(),
             (Year::_2026, Day::_06) => y2026::d06::get_solver(),
             (Year::_2026, Day::_07) => y2026::d07::get_solver(),
+            (Year::_2026, Day::_08) => y2026::d08::get_solver(),
             _ => return,
         };
 
